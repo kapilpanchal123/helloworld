@@ -64,6 +64,12 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+		<!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct -->
+		<dependency>
+		    <groupId>org.mapstruct</groupId>
+		    <artifactId>mapstruct</artifactId>
+		    <version>1.6.3</version>
+		</dependency>
 	</dependencies>
 
 	<build>
@@ -76,6 +82,13 @@
 						<path>
 							<groupId>org.projectlombok</groupId>
 							<artifactId>lombok</artifactId>
+							<version>1.18.42</version>
+						</path>
+						<path>
+							<!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct-processor -->
+						    <groupId>org.mapstruct</groupId>
+						    <artifactId>mapstruct-processor</artifactId>
+						    <version>1.6.3</version>
 						</path>
 					</annotationProcessorPaths>
 				</configuration>

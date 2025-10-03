@@ -1,6 +1,8 @@
 package com.java.helloworld.entity;
 
 import java.io.Serializable;
+import java.time.LocalDateTime;
+
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
@@ -30,4 +32,9 @@ public class UserEntity implements Serializable {
 	private String firstname;
 	private String lastname;
 	private Integer age;
+	
+	private LocalDateTime createdAt;
+	private String createdBy;
+	private LocalDateTime changedAt;
+	private String changedBy;
 }
