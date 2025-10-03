@@ -20,7 +20,7 @@ import lombok.extern.slf4j.Slf4j;
 @SpringBootTest
 class UserEntityServiceImplTest {
 	private static final int RUNS = 1_000_000;
-	
+
 	@Autowired
 	private ObjectMapper objectMapper;
 
@@ -116,7 +116,7 @@ class UserEntityServiceImplTest {
     System.out.println("Default:   " + humanReadable(memDefault));
     System.out.println("Optimized: " + humanReadable(memOptimized));
 	}
-	
+
 	@Test
 	void testAddUserListOptimizationJsonPayload() throws JsonProcessingException {
 	// Default mapper (serializes nulls)
