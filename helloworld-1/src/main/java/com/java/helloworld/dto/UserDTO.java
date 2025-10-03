@@ -1,6 +1,13 @@
 package com.java.helloworld.dto;
 
 import java.io.Serializable;
+import java.util.List;
+import java.util.Map;
+
+import org.springframework.boot.autoconfigure.security.SecurityProperties.User;
+
+import com.fasterxml.jackson.annotation.JsonInclude;
+
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -21,4 +28,8 @@ public class UserDTO implements Serializable {
 	private String firstname;
 	private String lastname;
 	private Integer age;
+	private List<String> listOfStrings;
+	private Map<String, Integer> mapOfValues;
+	private List<UserDTO> userDTO;
+	private Map<String, UserDTO> mapOfObjects;
 }
